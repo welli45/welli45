@@ -10,6 +10,7 @@ Além disso, faço parte do GIARS - Grupo Interdisciplinar de Pesquisa em Análi
 
 * :mortar_board: Mestrando em Sociologia - UFMG
 * :mortar_board: Cientista Social - UFMG
+* :office: Fui analista de Dados - DigitalBot 
 * :office: Fui analista de Dados - OGE - MG
 * :office: Fui estagiário em Análise de Redes e Dados no Instituto Cordial
 * :office: Fui estagiário em Análise de Dados na SEDESE-MG
