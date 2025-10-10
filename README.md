@@ -38,7 +38,7 @@ Além disso, faço parte do GIARS - Grupo Interdisciplinar de Pesquisa em Análi
 
 ### Python
 ---
-* [Desempenho dos Alunos nos Provas](https://github.com/welli45/Student-performance-prediction)
+* [Desempenho dos Alunos nas Provas](https://github.com/welli45/Student-performance-prediction)
   
 ### Power BI
 ---
