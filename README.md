@@ -8,7 +8,7 @@
 
 Além disso, faço parte do GIARS - Grupo Interdisciplinar de Pesquisa em Análise de Redes Sociais, vinculado à FAFICH da UFMG. Meu interesse profissional e acadêmico se concentra na análise de dados, pesquisa científica, meio ambiente, políticas públicas para redução das desigualdades sociais, geração de emprego e renda, tecnologia e aplicação de ferramentas como linguagem de programação R, Microsoft Power BI, estatística e suas diversas aplicações.</p>
 
-* :mortar_board: Mestrando em Sociologia - UFMG
+* :mortar_board: Mestre e Doutorando em Sociologia - UFMG
 * :mortar_board: Cientista Social - UFMG
 * :office: Fui analista de Dados - DigitalBot 
 * :office: Fui analista de Dados - OGE - MG
