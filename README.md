@@ -53,7 +53,7 @@ Além disso, faço parte do GIARS - Grupo Interdisciplinar de Pesquisa em Análi
   
 ### Habilidades Técnicas
 ---
-<img src="https://www.r-project.org/Rlogo.png" width="150" height="105"> <img src = "https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/community/logos/python-logo-only.png" width="100,7" height="117,8">  <img src = "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/New_Power_BI_Logo.svg/64px-New_Power_BI_Logo.svg.png" width="80" height="80"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Google_Sheets_2020_Logo.svg/64px-Google_Sheets_2020_Logo.svg.png">
+<img src="https://www.r-project.org/Rlogo.png" width="150" height="105"> <img src = "https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/community/logos/python-logo-only.png" width="100,7" height="117,8">  <img src = "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/New_Power_BI_Logo.svg/64px-New_Power_BI_Logo.svg.png" width="80" height="80"> <img src="[https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Google_Sheets_2020_Logo.svg/64px-Google_Sheets_2020_Logo.svg.png](https://www.bing.com/images/search?view=detailV2&ccid=82HBjePM&id=B3F1EB005655CA4831BF788A51A5D9991DF4C599&thid=OIP.82HBjePMM_kjEzL_ABtitAHaGx&mediaurl=https%3a%2f%2fw7.pngwing.com%2fpngs%2f249%2f999%2fpng-transparent-google-sheets-logo-and-symbol.png&cdnurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.f361c18de3cc33f9231332ff001b62b4%3frik%3dmcX0HZnZpVGKeA%26pid%3dImgRaw%26r%3d0&exph=841&expw=920&q=seets&FORM=IRPRST&ck=0FA4710F0094E16163408C905800F16B&selectedIndex=2&itb=0)">
 
 <!---
 welli45/welli45 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
