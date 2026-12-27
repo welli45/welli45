@@ -53,7 +53,9 @@ Além disso, faço parte do GIARS - Grupo Interdisciplinar de Pesquisa em Análi
   
 ### Habilidades Técnicas
 ---
-<img src="https://www.r-project.org/Rlogo.png" width="150" height="105"> <img src = "https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/community/logos/python-logo-only.png" width="100,7" height="117,8">  <img src = "https://commons.wikimedia.org/wiki/File:New_Power_BI_Logo.svg" width="80" height="80"> <img src = "https://commons.wikimedia.org/wiki/File:Google_Sheets_icon_(August_2026).svg" width="80" height="80">
+#### Power BI
+#### R
+#### Planilhas 
 
 <!---
 welli45/welli45 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
